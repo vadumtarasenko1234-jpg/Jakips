@@ -26,7 +26,7 @@
 
 Посилання на опубліковану сторінку:
 
-https://gonflik.github.io/web-something-college/laba2/index.html
+https://vadumtarasenko1234-jpg.github.io/web-programming/lab2/
 
 Скріншот результату:
 
