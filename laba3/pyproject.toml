@@ -1,0 +1,18 @@
+[project]
+name = "laba3-coverage"
+version = "0.1.0"
+description = "Навчальний приклад тестування покриття коду"
+requires-python = ">=3.10,<4.0"
+dependencies = []
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+coverage = ">=7.6,<8.0"
+pytest = ">=8.3,<10.0"
+pytest-cov = ">=6.0,<8.0"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_app.py"]
