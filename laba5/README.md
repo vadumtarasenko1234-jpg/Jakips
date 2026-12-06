@@ -39,6 +39,11 @@ UTC. Реальний результат кожного запуску буде 
 
 ## Скріншоти
 
-Скріншот успішного CI-запуску буде додано після першого запуску workflow на
-GitHub. Для ручного workflow додайте окремі знімки запуску зі значенням
-`Executer` та з власним ім'ям після злиття змін у `main`.
+Реальний успішний запуск `Python tests` із двома jobs:
+
+![Успішний запуск Python tests: обидва jobs завершилися успішно](./screenshots/python-tests.png)
+
+[Відкрити цей запуск на GitHub](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/runs/47657568925).
+
+Скріншоти ручного workflow зі значенням `Executer` та власним ім'ям можна
+додати після злиття змін у `main` і реального запуску `Manual and scheduled tasks`.
