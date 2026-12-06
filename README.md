@@ -1,3 +1,9 @@
+[![Python tests](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/workflows/python-tests.yml/badge.svg)](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/workflows/python-tests.yml)
+[![Manual and scheduled tasks](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/workflows/manual.yml/badge.svg)](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/workflows/manual.yml)
+
+GitHub Actions lab 5: [report](./laba5/README.md). This is separate from the
+existing OOP lab in `lab 5`.
+
 ### Звіт до роботи  
 ## Тема: Вступні заняття: налаштування середовища, початок роботи з Python та Markdown.  
 ### Мета роботи: Налаштувати середовище роботи VS Code, створити репозиторій Github та налаштувати інтеграцію з ним, написати першу програму на Python та створити звіт з використанням форматування Markdown.

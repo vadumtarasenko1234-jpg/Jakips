@@ -1,0 +1,46 @@
+name: Manual and scheduled tasks
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Name to greet (use "Executer" to skip the greeting)
+        required: true
+        default: Executer
+        type: string
+  schedule:
+    - cron: "17 15 * * 2"
+
+permissions:
+  contents: read
+
+jobs:
+  greet:
+    name: Greet the requested user
+    if: github.event_name == 'workflow_dispatch' && inputs.name != 'Executer'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Send greeting
+        env:
+          LABA5_NAME: ${{ inputs.name }}
+        run: python laba5/automation_demo.py
+
+  scheduled-task:
+    name: Report workflow trigger
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.name == 'Executer')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Show trigger details
+        run: python laba5/automation_demo.py
