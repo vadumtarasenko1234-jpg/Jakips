@@ -39,11 +39,15 @@ UTC. Реальний результат кожного запуску буде 
 
 ## Скріншоти
 
-Реальний успішний запуск `Python tests` із двома jobs:
+Успішний запуск `Python tests` у гілці `main`:
 
-![Успішний запуск Python tests: обидва jobs завершилися успішно](./screenshots/python-tests.png)
+![Статус успішного запуску Python tests у main](./screenshots/python-tests.png)
 
-[Відкрити цей запуск на GitHub](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/runs/47657568925).
+Деталі запуску: обидва незалежні jobs завершилися успішно:
 
-Скріншоти ручного workflow зі значенням `Executer` та власним ім'ям можна
-додати після злиття змін у `main` і реального запуску `Manual and scheduled tasks`.
+![Успішне завершення обох jobs](./screenshots/python-tests-jobs.png)
+
+[Відкрити запуск на GitHub](https://github.com/vadumtarasenko1234-jpg/Jakips/actions/runs/47657811515).
+
+Скріншоти ручного workflow зі значенням `Executer` та власним ім'ям потрібно
+додати після відповідних ручних запусків `Manual and scheduled tasks` на GitHub.
